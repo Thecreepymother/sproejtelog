@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SprøjteLog — Digital sprøjtejournal til anlægsgartnere</title>
+  <meta name="description" content="Log sprøjtning på 1 minut i mobilen. Lovlig sprøjtejournal og PDF til kommunen og kunden. Fra 199 kr/md." />
+  <style>
+    :root {
+      --bg: #0f1410;
+      --surface: #1a2218;
+      --accent: #5cb85c;
+      --accent-dim: #3d8b3d;
+      --text: #e8efe6;
+      --muted: #9aad96;
+      --border: #2a3528;
+    }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; }
+  header { margin-bottom: 2.5rem; }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+    border: 1px solid var(--border);
+    padding: 0.35rem 0.65rem;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+  }
+  h1 {
+    font-size: clamp(1.75rem, 5vw, 2.35rem);
+    line-height: 1.15;
+    margin: 0 0 1rem;
+    font-weight: 700;
+  }
+  .lead { font-size: 1.125rem; color: var(--muted); margin: 0 0 1.75rem; }
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #0a0f0a;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.75rem 1.25rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  .btn:hover { background: var(--accent-dim); color: #fff; }
+  .btn-secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .btn-secondary:hover { border-color: var(--muted); }
+  .price { font-size: 0.95rem; color: var(--muted); }
+  .price strong { color: var(--text); }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  h2 { font-size: 1.1rem; margin: 0 0 0.75rem; }
+  ul { margin: 0; padding-left: 1.25rem; color: var(--muted); }
+  li { margin-bottom: 0.5rem; }
+  li strong { color: var(--text); }
+  .waitlist {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .waitlist label { display: block; font-weight: 600; margin-bottom: 0.5rem; }
+  .waitlist input[type="email"] {
+    width: 100%;
+    max-width: 360px;
+    padding: 0.65rem 0.85rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    font-size: 1rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.75rem;
+  }
+  footer {
+    margin-top: 2.5rem;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="badge">Til anlægsgartnere &amp; entreprenører</span>
+      <h1>SprøjteLog — sprøjtejournal på mobilen</h1>
+      <p class="lead">
+        Log sprøjtningen på under ét minut — og send en lovlig kopi til kommunen eller kunden med ét tryk.
+        Slut med papir, ringbind og stress ved kontrol.
+      </p>
+      <div class="hero-cta">
+        <a class="btn" href="#venteliste">Kom på ventelisten</a>
+        <a class="btn btn-secondary" id="contact-mail" href="#">Skriv til os</a>
+      </div>
+      <p class="price">Planlagt pris: <strong>199 kr/md</strong> · ingen binding · 14 dages gratis ved launch</p>
+    </header>
+
+    <section>
+      <h2>Problemet</h2>
+      <p style="margin:0; color: var(--muted);">
+        I skal føre sprøjtejournal efter Miljøstyrelsens krav (Bilag 7) og overdrage kopi til kommune og virksomhedskunder.
+        Digitalisering bliver skærpet frem mod 2030 — men de fleste landbrugs-apps passer ikke til gartner-hverdagen.
+      </p>
+    </section>
+
+    <section>
+      <h2>Sådan hjælper SprøjteLog</h2>
+      <ul>
+        <li><strong>Ét skærmbillede</strong> — lokation, areal, middel, dosis og dato ude på pladsen</li>
+        <li><strong>PDF og e-mail</strong> — klar journal til kunden uden om papir</li>
+        <li><strong>Opbevaring i 3+ år</strong> — så I er klar, når der spørges</li>
+      </ul>
+    </section>
+
+    <section class="waitlist" id="venteliste">
+      <h2>Venteliste — vi søger 5 testfirmaer</h2>
+      <p style="color: var(--muted); margin: 0 0 1rem;">
+        Vi bygger kun den fulde app, når nok anlægsgartnere har sagt ja. Tilmeld dig — så kontakter vi dig til en kort samtale.
+      </p>
+      <label for="email">Din e-mail</label>
+      <input type="email" id="email" placeholder="din@firma.dk" required />
+      <button type="button" class="btn" id="waitlist-btn">Tilmeld venteliste</button>
+      <p style="font-size: 0.85rem; color: var(--muted); margin-top: 1rem;">
+        Åbner din mail-app med en færdig besked — eller skriv direkte til kontakt-mailen nedenfor.
+      </p>
+    </section>
+
+    <footer>
+      SprøjteLog er under udvikling. Dette er en validerings-side — ikke et færdigt produkt endnu.
+      <br />Kontakt: <a id="footer-mail" href="#" style="color: var(--accent);">venteliste</a>
+    </footer>
+  </div>
+  <script>
+    const CONTACT = "REPLACE_WITH_YOUR_EMAIL@example.com";
+    function mailto(subject, body) {
+      return "mailto:" + CONTACT + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+    }
+    document.getElementById("contact-mail").href = mailto("SprøjteLog — jeg vil teste", "Hej,\n\nJeg er anlægsgartner og vil gerne høre mere om SprøjteLog.\n\n");
+    document.getElementById("footer-mail").href = mailto("SprøjteLog venteliste", "Jeg vil gerne på ventelisten.\n\n");
+    document.getElementById("footer-mail").textContent = CONTACT;
+    document.getElementById("waitlist-btn").addEventListener("click", function () {
+      const el = document.getElementById("email");
+      if (!el.validity.valid) { el.reportValidity(); return; }
+      const body = "Jeg vil gerne på ventelisten til SprøjteLog.\n\nMin e-mail: " + el.value + "\n\nFirma/navn:\nKommune- eller erhvervskunder (ja/nej):\n";
+      window.location.href = mailto("SprøjteLog venteliste", body);
+    });
+  </script>
+</body>
+</html>
