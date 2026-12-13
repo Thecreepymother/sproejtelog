@@ -12,8 +12,9 @@ Research og **validering** af digital sprøjtejournal til anlægsgartnere.
 
 ## Repo
 
-- **GitHub:** (sættes efter push — se nedenfor)
-- **Landing (validering):** åbn [`landing/index.html`](landing/index.html) i browseren, eller host mappen på GitHub Pages
+- **GitHub:** https://github.com/Thecreepymother/sproejtelog
+- **Landing (validering):** [`landing/index.html`](landing/index.html) — åbn lokalt eller via [rå fil på GitHub](https://github.com/Thecreepymother/sproejtelog/blob/master/landing/index.html)
+- **GitHub Pages (valgfrit):** Settings → Pages → Build from branch → mappen `/landing` (eller hele repo som static)
 
 ## Første skridt (du)
 
