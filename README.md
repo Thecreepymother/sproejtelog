@@ -64,8 +64,21 @@ Almindelige brugere ser **ikke** Admin-fanen.
 
 ## Deploy (Vercel)
 
-```bash
-npx vercel
+CLI er installeret via `npx vercel`, men denne maskine er **ikke logget ind** (`vercel whoami` → Logged out). Anonym midlertidig deploy fejler desuden på Windows med `EPERM symlink` i Vercel’s lokale builder-cache.
+
+### Anbefalet: GitHub → Vercel (live URL)
+
+1. Åbn [https://vercel.com/new](https://vercel.com/new) og log ind (GitHub)
+2. Importér repoet **Thecreepymother/sproejtelog**
+3. Framework: Next.js (auto) — Deploy
+4. Kopiér production-URL (fx `https://sproejtelog.vercel.app`)
+
+### Alternativ: CLI
+
+```powershell
+$env:Path = "C:\Program Files\nodejs;" + $env:Path
+npx vercel login
+npx vercel --prod --yes
 ```
 
-Link gerne til GitHub-repoet `Thecreepymother/sproejtelog` under opsætning, så pushes kan auto-deploye.
+Efter login kan du også linke projektet til GitHub i Vercel-dashboardet for auto-deploy på push.
