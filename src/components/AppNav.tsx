@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useStore } from "./Providers";
 
-const links = [
+const baseLinks = [
   { href: "/app", label: "Hjem" },
   { href: "/app/ny", label: "Ny" },
   { href: "/app/kunder", label: "Kunder" },
@@ -12,9 +13,13 @@ const links = [
 
 export function AppNav() {
   const pathname = usePathname();
+  const { state } = useStore();
+  const links = state.isAdmin
+    ? [...baseLinks, { href: "/app/admin", label: "Admin" }]
+    : baseLinks;
 
   return (
-    <nav className="nav">
+    <nav className={`nav${state.isAdmin ? " nav-admin" : ""}`}>
       {links.map((link) => {
         const active =
           link.href === "/app"

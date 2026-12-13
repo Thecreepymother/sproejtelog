@@ -52,6 +52,7 @@ export interface SprayLog {
 
 export interface AppState {
   email: string | null;
+  isAdmin: boolean;
   company: Company | null;
   customers: Customer[];
   products: Product[];
@@ -72,3 +73,7 @@ export const CUSTOMER_TYPE_LABELS: Record<CustomerType, string> = {
   business: "Virksomhed",
   private: "Privat have",
 };
+
+/** Built-in admin for MVP (localStorage only). */
+export const ADMIN_EMAIL = "admin@sproejtelog.dk";
+export const ADMIN_PASSWORD = "admin123";

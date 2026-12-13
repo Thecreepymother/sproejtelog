@@ -20,13 +20,35 @@ npm run dev
 
 Data gemmes i browseren (`localStorage`) i denne MVP.
 
+## Admin-profil (MVP)
+
+Der er en indbygget admin-konto med lokal adgangskode (kun til demo — ikke produktionssikkerhed).
+
+1. Gå til **Log ind**
+2. E-mail: `admin@sproejtelog.dk`
+3. Adgangskode: `admin123`
+4. Du lander direkte i appen (firma oprettes automatisk)
+5. Åbn fanen **Admin** i bundmenuen
+
+På `/app/admin` kan du:
+
+- Se oversigt (antal logs, kunder, produkter)
+- Se firmainfo
+- Liste / redigere / slette produkter (navn + reg.-nr. + bifare)
+- Nulstille til seed-produkter
+- Rydde demo-data (kunder + logs + seed-produkter)
+- Eksportere al data som JSON
+
+Almindelige brugere ser **ikke** Admin-fanen.
+
 ## Hvad er med
 
 - Landing, login, onboarding
 - Ny sprøjtning (lovpligtige Bilag 7-felter)
 - Kunder (kommune / virksomhed / privat)
 - Journal + PDF + mailto-kopi
-- Seedede pesticidprodukter (ret reg.-nr. efter aktuelle midler)
+- Seedede pesticidprodukter med reg.-nr. fra Middeldatabasen
+- Admin-panel (kun for admin-konto)
 
 ## Docs
 
@@ -34,7 +56,16 @@ Data gemmes i browseren (`localStorage`) i denne MVP.
 - [underbranche-valg.md](underbranche-valg.md)
 - [anbefaling-marked.md](anbefaling-marked.md)
 - [hurtig-start.md](hurtig-start.md)
+- [outreach-anlaegsgartnere.md](outreach-anlaegsgartnere.md) — outreach + interview til 199 kr/md
 
 ## Prisidé
 
 199 kr/md
+
+## Deploy (Vercel)
+
+```bash
+npx vercel
+```
+
+Link gerne til GitHub-repoet `Thecreepymother/sproejtelog` under opsætning, så pushes kan auto-deploye.

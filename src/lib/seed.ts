@@ -1,63 +1,66 @@
 import type { Product } from "./types";
 
-/** Almindelige midler til anlægsgartneri — placeholder-reg.nr. skal erstattes med aktuelle. */
+/**
+ * Almindelige midler til anlægsgartneri.
+ * Reg.nr. fra Middeldatabasen / Miljøstyrelsen (tjek altid aktuelt status før brug).
+ */
 export const SEED_PRODUCTS: Product[] = [
   {
     id: "p-roundup",
-    name: "Roundup Flex",
-    regNr: "18-642",
+    name: "Roundup Flex 500",
+    regNr: "18-687",
     defaultDose: 3.6,
     defaultUnit: "l/ha",
   },
   {
-    id: "p-glyfonova",
-    name: "Glyfonova Plus",
-    regNr: "18-XXX",
+    id: "p-glyphomax",
+    name: "Glyphomax 480 HL",
+    regNr: "756-9",
     defaultDose: 4,
     defaultUnit: "l/ha",
   },
   {
     id: "p-finalsan",
-    name: "Finalsan",
-    regNr: "18-YYY",
+    name: "TopGun Finalsan Koncentrat",
+    regNr: "364-12",
     defaultDose: 10,
     defaultUnit: "ml/m2",
   },
   {
     id: "p-katoun",
     name: "Katoun Gold",
-    regNr: "18-ZZZ",
+    regNr: "631-17",
     defaultDose: 8,
     defaultUnit: "ml/m2",
   },
   {
     id: "p-beloukha",
     name: "Beloukha",
-    regNr: "18-AAA",
+    regNr: "631-15",
     defaultDose: 16,
     defaultUnit: "l/ha",
   },
   {
-    id: "p-garlon",
-    name: "Garlon Ultra",
-    regNr: "18-BBB",
+    id: "p-powermax",
+    name: "Roundup PowerMax XXL",
+    regNr: "18-684",
     defaultDose: 2,
-    defaultUnit: "l/ha",
+    defaultUnit: "kg/ha",
   },
   {
     id: "p-lamdex",
     name: "Lamdex",
-    regNr: "18-CCC",
-    defaultDose: 0.15,
-    defaultUnit: "l/ha",
+    regNr: "396-77",
+    defaultDose: 0.2,
+    defaultUnit: "kg/ha",
     beeHazard: true,
   },
   {
     id: "p-kaiso",
     name: "Kaiso Sorbie",
-    regNr: "18-DDD",
-    defaultDose: 0.075,
-    defaultUnit: "l/ha",
+    regNr: "347-25",
+    defaultDose: 0.15,
+    defaultUnit: "kg/ha",
     beeHazard: true,
   },
 ];
