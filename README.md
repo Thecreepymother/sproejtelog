@@ -1,37 +1,40 @@
-# Markedsideer / SprøjteLog
+# SprøjteLog
 
-Research og **validering** af digital sprøjtejournal til anlægsgartnere.
+Digital sprøjtejournal til anlægsgartnere (Bilag 7).  
+Log sprøjtning på mobilen → PDF/e-mail-kopi til kommune/kunde.
 
-## Beslutning
+**GitHub:** https://github.com/Thecreepymother/sproejtelog
 
-| Valg | Resultat |
-|------|----------|
-| Markedstype | Micro-vertical logbog (#3) |
-| Underbranche | **Anlægsgartner** (~4.300 firmaer i DK) |
-| Produkt | **SprøjteLog** — sprøjtejournal (Bilag 7) |
+## Kør lokalt
 
-## Repo
+```bash
+npm install
+npm run dev
+```
 
-- **GitHub:** https://github.com/Thecreepymother/sproejtelog
-- **Landing (validering):** [`landing/index.html`](landing/index.html) — åbn lokalt eller via [rå fil på GitHub](https://github.com/Thecreepymother/sproejtelog/blob/master/landing/index.html)
-- **GitHub Pages (valgfrit):** Settings → Pages → Build from branch → mappen `/landing` (eller hele repo som static)
+Åbn [http://localhost:3000](http://localhost:3000).
 
-## Første skridt (du)
+1. Opret konto med e-mail  
+2. Indtast firmanavn + CVR  
+3. Tilføj kunde → Ny sprøjtning → Download PDF under Journal  
 
-1. **Sæt kontakt-mail** i `landing/index.html` — erstat `REPLACE_WITH_YOUR_EMAIL@example.com` i scriptet med din e-mail.
-2. **Del landingssiden** med 5–10 anlægsgartnere (Facebook, netværk, kolde opkald).
-3. **Mål:** mindst 5 siger ja til at teste → derefter byg MVP (se [mvp-sproejtejournal.md](mvp-sproejtejournal.md)).
-4. **Host landing (valgfrit):** GitHub Pages fra `/landing` eller Vercel/Netlify.
+Data gemmes i browseren (`localStorage`) i denne MVP.
+
+## Hvad er med
+
+- Landing, login, onboarding
+- Ny sprøjtning (lovpligtige Bilag 7-felter)
+- Kunder (kommune / virksomhed / privat)
+- Journal + PDF + mailto-kopi
+- Seedede pesticidprodukter (ret reg.-nr. efter aktuelle midler)
 
 ## Docs
 
-1. [anbefaling-marked.md](anbefaling-marked.md)
-2. [hurtig-start.md](hurtig-start.md)
-3. [underbranche-valg.md](underbranche-valg.md)
-4. [mvp-sproejtejournal.md](mvp-sproejtejournal.md)
+- [mvp-sproejtejournal.md](mvp-sproejtejournal.md)
+- [underbranche-valg.md](underbranche-valg.md)
+- [anbefaling-marked.md](anbefaling-marked.md)
+- [hurtig-start.md](hurtig-start.md)
 
-## Status
+## Prisidé
 
-- Landing klar til validering
-- Fuld app **ikke** bygget endnu (bevidst)
-- Prisidé: **199 kr/md**
+199 kr/md
